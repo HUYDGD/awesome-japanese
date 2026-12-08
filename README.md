@@ -21,6 +21,7 @@
 - [Anki](https://apps.ankiweb.net) - Anki is a program which makes remembering things easy. Because it's a lot more efficient than traditional study methods, you can either greatly decrease your time spent studying, or greatly increase the amount you learn.
 - [Texthooker](https://texthooker.com) - Texthooker for extracting clipboard text to brower.
 - [Yomichan](https://foosoft.net/projects/yomichan) - A very useful extension for Japanese learners.
+- [JLPT Read](https://jlptread.com/words/furigana) - Free no-login Japanese study toolkit (furigana converter, KanjiVG stroke-order animations, printable PDF worksheets, kana typing practice) and JLPT N5–N1 graded reading with audio.
 ### Hiragana & Katakana
 - [itazuraneko](https://itazuraneko.neocities.org/learn/kana) - Kana learning tool.
 - [ponder Kana](https://ponder.ac/japanese/1) - Ponder Kana.
